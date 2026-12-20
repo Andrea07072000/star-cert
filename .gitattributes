@@ -1,0 +1,5 @@
+# Certified files must stay byte-exact on every checkout: no line-ending conversion (a clone on Windows with
+# core.autocrlf=true would otherwise change their SHA-256 and every example certificate would fail).
+examples/** -text
+# internal release tooling: not part of the public export
+tools/export_clean.py export-ignore

@@ -1,0 +1,8 @@
+{
+ "note": "Public keys whose certificates star-cert accepts. Adding a key here is a governance act: commit + reason.",
+ "keys": [
+  {"key_id": "bcbb5cbd27eec499", "public_key": "zWX9JEkWqpekvNXhQy/NlxmtaptcUFRj4W5XHZNjM9A=",
+   "owner": "S.T.A.R. (Andrea Cavazzini)", "since": "2026-12-15",
+   "private_key_location": "outside every repository: ~/.star/star_cert_ed25519.pem on the issuer's machine"}
+ ]
+}

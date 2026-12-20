@@ -1,0 +1,5 @@
+{"id": "CERT-EXAMPLE-HELLO-v1",
+ "claim": {"statement": "In data.csv, y = 2x on every row.", "scope": "example shipped with star-cert"},
+ "inputs": ["data.csv"], "verifier_files": ["check.py"],
+ "verifier": {"argv": ["{python}", "check.py"], "expect_stdout_contains": "PASS"},
+ "outputs": []}

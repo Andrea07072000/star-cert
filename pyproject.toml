@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "star-cert"
+version = "0.2.0rc1"
+description = "Signed, re-checkable certificates for computational results: Ed25519 + SHA-256 + a verifier anyone can re-run."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Andrea Cavazzini (S.T.A.R.)" }]
+requires-python = ">=3.10"
+dependencies = ["cryptography>=41"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Security :: Cryptography", "Topic :: Scientific/Engineering"]
+
+[project.scripts]
+star-cert = "star_cert.__main__:entry"
+
+[project.urls]
+Homepage = "https://github.com/Andrea07072000/star-cert"
+
+[tool.setuptools]
+packages = ["star_cert"]
+
+[tool.setuptools.package-data]
+star_cert = ["FORMAT.md", "trusted_keys.json"]

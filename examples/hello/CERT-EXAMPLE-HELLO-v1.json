@@ -1,0 +1,46 @@
+{
+ "format": "star-cert/0.1",
+ "id": "CERT-EXAMPLE-HELLO-v1",
+ "claim": {
+  "statement": "In data.csv, y = 2x on every row.",
+  "scope": "example shipped with star-cert"
+ },
+ "inputs": [
+  {
+   "path": "data.csv",
+   "sha256": "5962ba6c35b56dabeb8121dd6656aba7b1e60afe0d2ddec498feb191057d15fe"
+  }
+ ],
+ "code": {
+  "commit": null,
+  "verifier_files": [
+   {
+    "path": "check.py",
+    "sha256": "c924d7745cb050724ca2e8e3e9132a19c64c41bf7b35c847b9a719704bf9b769"
+   }
+  ]
+ },
+ "environment": {
+  "python": "3.12.10",
+  "implementation": "CPython",
+  "system": "Windows"
+ },
+ "verifier": {
+  "argv": [
+   "{python}",
+   "check.py"
+  ],
+  "cwd": ".",
+  "expect_rc": 0,
+  "expect_stdout_contains": "PASS",
+  "timeout": 600
+ },
+ "outputs": [],
+ "verdict": "PASS",
+ "issued_at": "2026-12-15T14:09:49+00:00",
+ "issuer": {
+  "key_id": "bcbb5cbd27eec499",
+  "public_key": "zWX9JEkWqpekvNXhQy/NlxmtaptcUFRj4W5XHZNjM9A="
+ },
+ "signature": "f70CSVFppQQdi0Sqke2U2HuNJE5iIkOZA4zW1yaqbV66HuPEAXPdYAYBTAaZm29f8GB/TsZu6JJWDWWyDCWbDw=="
+}
