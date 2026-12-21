@@ -1,0 +1,48 @@
+{
+ "format": "star-cert/0.1",
+ "id": "CERT-P2-V04-OVERLAP-v2",
+ "claim": {
+  "claim_id": "CLM-P2-V04-OVERLAP",
+  "doi": "10.5281/zenodo.25207545",
+  "statement": "In the pre-registered synthetic benchmark #3, 17 of 18 Orbit Risk Sentinel v0.4 Monte Carlo checks have a 95% interval that overlaps the reference interval.",
+  "scope": "Interval overlap on synthetic pre-registered events, verified independently from raw rows and SHA256SUMS.txt; G_019 remains low by a factor of 2.4 (declared limit)."
+ },
+ "inputs": [
+  {
+   "path": "ORBIT_SENTINEL_V04_CODE_AND_DATA.zip",
+   "sha256": "83f6633546cf72c520cf3db470726ebaf88b71bd5d63bcefcdf85ef7c0257950"
+  }
+ ],
+ "code": {
+  "commit": "815f76fff476e3c41bb9aad69e0e84fcec7a3a20",
+  "verifier_files": [
+   {
+    "path": "paper2_v04.py",
+    "sha256": "7b32775aa4746be7e1a784f2003a0418a60b1a77f5fd77e74ba40ea73171a44e"
+   }
+  ]
+ },
+ "environment": {
+  "python": "3.12.10",
+  "implementation": "CPython",
+  "system": "Windows"
+ },
+ "verifier": {
+  "argv": [
+   "{python}",
+   "paper2_v04.py"
+  ],
+  "cwd": ".",
+  "expect_rc": 0,
+  "expect_stdout_contains": "PASS",
+  "timeout": 120
+ },
+ "outputs": [],
+ "verdict": "PASS",
+ "issued_at": "2026-12-20T15:43:18+00:00",
+ "issuer": {
+  "key_id": "bcbb5cbd27eec499",
+  "public_key": "zWX9JEkWqpekvNXhQy/NlxmtaptcUFRj4W5XHZNjM9A="
+ },
+ "signature": "YFbIh93Q5e9Jo9Q3A/w9LQTJjinnbnYiB08qcpCfgjT5jiWu/3QrCbeLYAZu8lrHsB66fTDQjaAjjPSzwMkRBA=="
+}

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "star-cert"
-version = "0.2.0rc1"
+version = "0.2.0rc2"
 description = "Signed, re-checkable certificates for computational results: Ed25519 + SHA-256 + a verifier anyone can re-run."
 readme = "README.md"
 license = "Apache-2.0"

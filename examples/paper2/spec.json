@@ -1,0 +1,19 @@
+{
+ "id": "CERT-P2-V04-OVERLAP-v2",
+ "claim": {
+  "claim_id": "CLM-P2-V04-OVERLAP",
+  "doi": "10.5281/zenodo.25207545",
+  "statement": "In the pre-registered synthetic benchmark #3, 17 of 18 Orbit Risk Sentinel v0.4 Monte Carlo checks have a 95% interval that overlaps the reference interval.",
+  "scope": "Interval overlap on synthetic pre-registered events, verified independently from raw rows and SHA256SUMS.txt; G_019 remains low by a factor of 2.4 (declared limit)."
+ },
+ "inputs": ["ORBIT_SENTINEL_V04_CODE_AND_DATA.zip"],
+ "verifier_files": ["paper2_v04.py"],
+ "verifier": {
+  "argv": ["{python}", "paper2_v04.py"],
+  "cwd": ".",
+  "expect_rc": 0,
+  "expect_stdout_contains": "PASS",
+  "timeout": 120
+ },
+ "outputs": []
+}
